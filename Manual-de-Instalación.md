@@ -5,7 +5,7 @@ La página de descarga es: https://www.python.org/downloads/ y también se prove
 Lo siguiente que será necesario es clonar o descargarse este repositorio, tras lo cual habrá que abrir un interprete de comandos en la carpeta del proyecto, o bien ir hasta ella, y ejecutar el siguiente comando: _pip install -r requirements.txt_ o en caso de que no deje ejecutar pip directamente: _python -m pip install -r requirements.txt_
 
 También es necesario instalar una base de datos MySql, para esto hay varias alternativas:
-* Se puede instalar Docker e importar la imagen que está en la carpeta lib (o descargarse una imagen de mysql y seguir los pasos de instalación de la otra opción). Para instalarse Docker aquí está el instalador https://hub.docker.com/editions/community/docker-ce-desktop-windows y aquí la guía de instalación https://docs.docker.com/docker-for-windows/install/
+* Se puede instalar Docker e importar la imagen que está en la carpeta lib (o descargarse una imagen de mysql y seguir los pasos de instalación de la otra opción) (Has de tener instalado git lfs para que se clone la imágen). Para instalarse Docker aquí está el instalador https://hub.docker.com/editions/community/docker-ce-desktop-windows y aquí la guía de instalación https://docs.docker.com/docker-for-windows/install/
 El comando para importar la imagen será desde un interprete de comandos en la carpeta lib: _docker import base.tar_ (La contraseña de la base de datos sería 'Contraseña1')
 * En caso de querer instalar la base de datos MySql aquí está el link de la guía de instalación https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/
 
