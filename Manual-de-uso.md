@@ -24,7 +24,7 @@ Desde la pantalla de selección de un modelo ya entrenado se puede escoger entre
 En la pantalla de predicción de etiquetas se podrán introducir los parámetros requeridos para predecir la issue y dar al botón ‘Predecir’ para que nos muestre las etiquetas predichas una vez. También se puede desplegar la pestaña de ‘Detalles del modelo’ para ver los parámetros de entrenamiento del modelo que se está utilizando.
 
  
-Pantalla de error
+# Pantalla de error
 En caso de algún error en la introducción de los datos saltará la pantalla de error, desde la cual podrás volver a la pantalla de inicio y empezar de nuevo.
 
 
