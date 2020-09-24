@@ -5,7 +5,7 @@ La página de descarga es: https://www.python.org/downloads/ y también se prove
 Lo siguiente que será necesario es clonar o descargarse este repositorio, tras lo cual habrá que abrir un interprete de comandos en la carpeta del proyecto, o bien ir hasta ella, y ejecutar el siguiente comando: _pip install -r requirements.txt_ o en caso de que no deje ejecutar pip directamente: _python -m pip install -r requirements.txt_
 
 Será necesario también correr los siguientes comandos: 
-* En la localización _/Applications/Python\ 3.8/ el comando Install\ Certificates.command_
+* En la localización _/Applications/Python\ 3.8/_ el comando _Install\ Certificates.command_
 * En la localización lib python Stop.py
 
 También es necesario instalar una base de datos MySql, para esto hay varias alternativas:
