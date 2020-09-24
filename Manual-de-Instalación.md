@@ -9,8 +9,9 @@ Será necesario también correr los siguientes comandos:
 * En la localización lib python Stop.py
 
 También es necesario instalar una base de datos MySql, para esto hay varias alternativas:
-* Se puede instalar Docker y descargar una imagen de mysql (con el comando _docker pull mysql_). Para instalar Docker aquí está el instalador https://hub.docker.com/editions/community/docker-ce-desktop-windows y aquí la guía de instalación https://docs.docker.com/docker-for-windows/install/
-* En caso de querer instalar la base de datos MySql aquí está el link de la guía de instalación https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/
+* Se puede instalar Docker y descargar una imagen de mysql. Para instalar Docker aquí está el instalador https://hub.docker.com/editions/community/docker-ce-desktop-windows y aquí la guía de instalación https://docs.docker.com/docker-for-windows/install/
+y para la imagen de MySQL https://hub.docker.com/_/mysql
+* En caso de querer instalar la base de datos MySQL aquí está el link de la guía de instalación https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/
 
 Una vez instalado se deberá de crear una cuenta con los permisos necesarios para crear las tablas y otra (o la misma si prefieres) con permisos para realizar inserciones y extracciones sobre la misma, el usuario y la contraseña de estas deberá colocarse en el archivo 'Conexion.txt' en los apartados user y passwd entre comillas simples. En este archivo también se debe rellenar los demás campos, el host habiendola instalado de forma local no hay problema, en caso de no hacerlo insertar la dirección IP de la máquina a la que se haya que conectar. El puerto será en el que se estén gestionando las peticiones de la base de datos. El parametro db no hay que cambiarlo ya que representa el esquema al que estamos accediendo. Para la creación de tablas con correr el archivo 'Creacion de tablas.sql' en tu base de datos basta. 
 
